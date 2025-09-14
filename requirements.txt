@@ -1,0 +1,27 @@
+# --- Core scientific stack ---
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+matplotlib
+seaborn
+
+# --- Geo & mapping ---
+folium
+leafmap
+haversine
+pyproj
+contextily
+streamlit-folium
+
+# --- Web / App ---
+streamlit
+st-mui-table
+
+# --- Stats & classification ---
+jenkspy
+seismostats
+
+# --- Extra ---
+numba
